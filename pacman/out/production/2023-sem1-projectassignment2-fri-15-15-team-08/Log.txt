@@ -1,0 +1,19 @@
+[PacMan] Location: 14-8. Score: 0. Pills: 0
+[PacMan] Location: 14-8. Score: 0. Pills: 0
+[PacMan] Location: 14-8. Score: 0. Pills: 0
+[PacMan] Location: 14-8. Score: 0. Pills: 0
+[PacMan] Location: 14-8. Score: 0. Pills: 0
+[PacMan] Location: 14-8. Score: 0. Pills: 0
+[PacMan] Location: 14-8. Score: 0. Pills: 0
+[PacMan] Location: 14-6. Score: 0. Pills: 0
+[PacMan] Location: 13-5. Score: 0. Pills: 0
+[PacMan] Location: 11-5. Score: 0. Pills: 0
+[PacMan] Location: 6-6. Eat Pill/Item: pills
+[PacMan] Location: 11-7. Score: 1. Pills: 1
+[PacMan] Location: 10-8. Score: 1. Pills: 1
+[PacMan] Location: 9-9. Eat Pill/Item: gold
+[PacMan] Location: 12-7. Score: 0. Pills: 0
+[PacMan] Location: 12-7. Score: 0. Pills: 0
+[PacMan] Location: 12-7. Score: 0. Pills: 0
+[PacMan] Location: 12-7. Score: 0. Pills: 0
+[PacMan] Location: 12-7. Score: 0. Pills: 0
